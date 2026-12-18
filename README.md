@@ -2,7 +2,7 @@ This is such an early project that I don't have much to write here. So, this wil
 
 ## Purpose
 
-This project was made because of my vision getting bad and I wanted to stop it and also stop other people's from being bad. So, it follows this rule that I'm pretty sure doctors say some people should follow. It starts a 20 minute timer, then it will tell you to look 20 feet away for 20 seconds. 
+This project was made because of my vision getting bad and I wanted to stop it and also stop other people's from being bad. So, it follows this rule that I'm pretty sure doctors say some people should follow. It starts a 20 minute timer, then it will tell you to look 20 feet away for 20 seconds. It's written on top of Avalonia on C#, so it runs on all platforms, just Android and iOS support will be later.
 
 ## Features
 
